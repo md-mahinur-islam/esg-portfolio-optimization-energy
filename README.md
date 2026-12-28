@@ -9,7 +9,7 @@ This empirical study evaluates the risk-return trade-offs, tail risk, and system
 ## Key Methodology
 * **Return Series:** Daily continuously compounded log returns, $\ln(P_t / P_{t-1})$.
 * **Risk & Tail-Risk Metrics:** Annualized volatility, 95% Historical Value-at-Risk (VaR), 95% Conditional Value-at-Risk (CVaR / Expected Shortfall), and Maximum Drawdown.
-* **Risk-Adjusted Performance:** Sharpe, Sortino, and Treynor ratios ($R_f = 4.0\%$).
+* **Risk-Adjusted Performance:** Sharpe, Sortino, and Treynor ratios ($R_f$ = 4.0%).
 * **Dynamic Systematic Risk:** 90-day rolling CAPM Beta against `SPY`.
 
 ## Key Findings
