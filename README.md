@@ -22,7 +22,7 @@ This empirical study evaluates the risk-return trade-offs, tail risk, and system
 
 ### Analytical Takeaways
 * **The Risk-Return Trade-off of ESG Mandates:** Enforcing a ≥60% green allocation reduces the maximum achievable Sharpe ratio by **0.21** (from `0.52` to `0.31`), but delivers substantial downside protection—cutting annualized volatility by **54.3%** (`25.81%` → `11.79%`), 95% Daily CVaR (Expected Shortfall) by **56.1%** (`-3.74%` → `-1.64%`), and Maximum Drawdown by **60.7%** (`-28.25%` → `-11.09%`).
-* **Green Bonds vs. Clean Energy Equities:** Under the 5-year sample period, the optimizer fulfills the green constraint entirely through **Green Bonds (`BGRN`)** rather than **Clean Energy Equities (`ICLN`)**, reflecting how higher interest-rate sensitivity and equity volatility weighed on clean-energy stocks while green fixed income acted as a low-beta (`0.36` portfolio beta) stabilizer.
+* **Green Bonds vs. Clean Energy Equities:** Over the 5-year sample period, the optimizer fulfills the green constraint entirely through **Green Bonds (`BGRN`)** rather than **Clean Energy Equities (`ICLN`)**, reflecting how higher interest-rate sensitivity and equity volatility weighed on clean-energy stocks while green fixed income acted as a low-beta (`0.36` portfolio beta) stabilizer.
 * **Minimum-Variance Trade-off:** Pushing green bond exposure to `92.7%` minimizes daily tail risk (`-1.06%` 95% CVaR; `7.36%` volatility), but yields an annualized return (`2.33%`) below the `4.0%` risk-free rate, resulting in a negative Sharpe ratio (`-0.23`).
 
 ## Visualizations
